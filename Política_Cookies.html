@@ -1,0 +1,163 @@
+
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+
+<!--Doy título a la página-->
+<title>Página de Cronos</title>
+
+<!-- enlazo la hoja de estilos-->
+<link rel="stylesheet" href="Estilos.css">
+<!-- Enlazo font awesome-->
+
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<header class="Encabezado">
+  <a href="index.html">BIENVENIDO A LA CLÍNICA CRONOS</a>
+</header>
+
+<!--Aquí voy a poner en enlace del téfono, mail y el instagram-->
+
+<div class="redes">
+
+  <!-- Enlace de Email -->
+  <a href="mailto:junitaperez@gmail.com">
+    <i class="fa-solid fa-envelope"></i>
+    <span>ENVÍANOS UN E-MAIL</span>
+  </a>
+
+  <!-- Enlace de Teléfono -->
+  <a href="tel:678965342">
+    <i class="fa-solid fa-mobile-screen-button"></i>
+    <span>678 96 53 42</span>
+  </a>
+
+  <!-- Enlace de Instagram -->
+  <a href="https://www.instagram.com/?hl=es" target="_blank" rel="noopener noreferrer" class="insta-btn">
+    <i class="fa-brands fa-instagram"></i>
+    <span>REDES SOCIALES</span>
+  </a>
+
+</div>
+
+
+ 
+<!-- Menú de navegación -->
+<nav>
+  <!-- Logo que vuelve al inicio -->
+  <a href="index.html">
+    <img class="Imagen" src="Imágenes/Logo.jpg">
+  </a>
+
+   <!-- Lista principal del menú -->
+  <ul>
+    <!-- 1. Añadimos la clase activo -->
+    <li><a href="index.html">INICIO</a></li>
+   
+
+    <!-- 2. Añadimos el icono de la flecha al enlace de Tratamientos -->
+    <li>
+      <a href="#">TRATAMIENTOS <i class="fa-solid fa-caret-down" style="font-size: 12px; margin-left: 4px;"></i></a>
+
+      <!-- Submenú desplegable (por defecto estará oculto) -->
+      <ul>
+        <li><a href="Fisioterpia_deportiva.html" target="_blank">Fisioterapia deportiva</a></li>
+        <li><a href="Fisioterapia_Traumatológica.html" target="_blank">Fisioterapia traumatológica</a></li>
+        <li><a href="Fisioterapia_neurológica.html" target="_blank">Fisioterapia neurológica</a></li>
+        <li><a href="Fisioterapia_suelo.html" target="_blank">Fisioterapia suelo pélvico</a></li>
+        <li><a href="Fisioterapia_Respiratoria.html" target="_blank" >Fisioterapia respiratoria</a></li>
+         <li><a href="Fisioterapia_pediátrica.html" target="_blank" class="enlace">Fisiotera pediátrica</li>
+        
+      </ul>
+    </li>
+
+    <li><a href="Testimonios_reales.html"  target="_blank">TESTIMONIOS</a></li>
+    <li><a href="tel:678965342">CONTACTO</a></li>
+  </ul>
+</nav>
+
+
+  
+<h2 class="encabezado-cookies">Política de Cookies</h2>
+<div class="encabezado">
+
+<p>En este sitio web respetamos tu privacidad. A continuación, te explicamos de manera clara y transparente qué son las cookies, cuáles utilizamos en nuestra página y cómo puedes gestionarlas o desactivarlas.</p>
+
+<h2>1. ¿Qué es una cookie?</h2>
+<p>Una cookie es un pequeño archivo de texto que un sitio web almacena en tu navegador (ordenador, tablet o teléfono móvil) al visitarlo. Las cookies permiten que una página web recuerde información sobre tu visita, como tu idioma preferido o tus opciones de navegación, facilitando tu próxima visita y haciendo que el sitio te resulte más útil.</p>
+
+<h2>2. ¿Qué tipos de cookies se utilizan en este sitio web?</h2>
+<p>Al ser una web desarrollada principalmente en HTML5 y CSS, el uso de cookies es mínimo. En este sitio podemos clasificar las cookies según su finalidad:</p>
+
+<ul>
+  <li><strong>Cookies técnicas (necesarias):</strong> Son aquellas que permiten al usuario la navegación a través de la página web y la utilización de las diferentes opciones o servicios que en ella existen. No requieren tu consentimiento previo para ser instaladas.</li>
+  <li><strong>Cookies de personalización o preferencia:</strong> Permiten recordar información para que accedas al servicio con determinadas características (por ejemplo, guardar la preferencia de tema claro/oscuro que selecciones).</li>
+</ul>
+
+<h2>3. Listado de cookies utilizadas</h2>
+<p>A continuación se detallan las cookies o mecanismos de almacenamiento que puede utilizar esta web:</p>
+
+<table border="1" cellpadding="8" cellspacing="0">
+  <thead>
+    <tr>
+      <th>Nombre / Tipo</th>
+      <th>Titular</th>
+      <th>Finalidad</th>
+      <th>Duración</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>Técnica / Preferencia</td>
+      <td>Propia</td>
+      <td>Almacenar preferencias de navegación del usuario (por ejemplo, idioma o diseño).</td>
+      <td>Sesión / Persistente</td>
+    </tr>
+  </tbody>
+</table>
+
+<p><em>Nota: Si en el futuro integramos herramientas de terceros (como Google Analytics, mapas o reproductores de vídeo), este listado se actualizará para incluir las cookies correspondientes.</em></p>
+
+<h2>4. Almacenamiento local (LocalStorage y SessionStorage)</h2>
+<p>Dado que la web utiliza estándares de HTML5, es posible que en lugar de cookies tradicionales utilicemos la tecnología de almacenamiento local del navegador (<em>localStorage</em> o <em>sessionStorage</em>). Esta tecnología sirve para guardar preferencias en tu propio dispositivo sin enviar datos a servidores externos y de manera totalmente segura.</p>
+
+<h2>5. Cómo configurar o desactivar las cookies en tu navegador</h2>
+<p>Puedes permitir, bloquear o eliminar las cookies instaladas en tu equipo mediante la configuración de las opciones del navegador que utilices en tu dispositivo:</p>
+
+<ul>
+  <li><a href="https://support.google.com/chrome/answer/95647?hl=es" target="_blank" rel="noopener">Google Chrome</a></li>
+  <li><a href="https://support.mozilla.org/es/kb/habilitar-y-deshabilitar-cookies-sitio-web-preferencias" target="_blank" rel="noopener">Mozilla Firefox</a></li>
+  <li><a href="https://support.apple.com/es-es/guide/safari/sfri11471/mac" target="_blank" rel="noopener">Safari</a></li>
+  <li><a href="https://support.microsoft.com/es-es/microsoft-edge/eliminar-las-cookies-en-microsoft-edge-63944205-422b-7d87-0382-4fe110b82172" target="_blank" rel="noopener">Microsoft Edge</a></li>
+</ul>
+
+<h2>6. Actualizaciones de la Política de Cookies</h2>
+<p>Esta política de cookies puede ser modificada en función de exigencias legislativas, reglamentarias, o con la finalidad de adaptar dicha política a las instrucciones dictadas por la Agencia Española de Protección de Datos (AEPD). Se aconseja a los usuarios que la me visiten periódicamente.</p>
+
+</div>
+<!--Creo el footer-->
+<footer>
+
+<div class="pie-inferior">
+
+<p class="clínica">2026 Clínica cronos</p>
+<span class="separadores">|</span>
+<a href="Aviso_Legal.html" class="enlace-pie">Aviso legal</a>
+<span class="separadores">|</span>
+<a href="Política_Cookies.html" class="enlace-pie">Política de cookies</a>
+<span class="separadores">|</span>
+<a href="Política_Privacidad.html" class="enlace-pie">Política de privacidad</a>
+
+</div>
+</footer>
